@@ -66,6 +66,25 @@
     position: relative;
     padding-top: 80px;
     user-select: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .banner-bottom-button{
+        position: absolute;
+        z-index: 1;
+        bottom: 0;
+        right: 0;
+
+        background-color: white;
+        display: flex;
+
+        & button{
+            border: none;
+            cursor: pointer;
+            padding: 20px;
+        }
+    }
 
     & .content-row {
         display: flex;
@@ -75,6 +94,7 @@
         margin: 0 auto;
 
         & img {
+
             width: 60%;
             object-fit: cover;
         }

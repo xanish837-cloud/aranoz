@@ -57,6 +57,22 @@
   position: relative;
   padding-top: 80px;
   user-select: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.banner-container .banner-bottom-button {
+  position: absolute;
+  z-index: 1;
+  bottom: 0;
+  right: 0;
+  background-color: white;
+  display: flex;
+}
+.banner-container .banner-bottom-button button {
+  border: none;
+  cursor: pointer;
+  padding: 20px;
 }
 .banner-container .content-row {
   display: flex;
