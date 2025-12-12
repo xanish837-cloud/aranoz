@@ -1,0 +1,101 @@
+@import url("https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sarabun:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style-type: none;
+  font-family: "Poppins";
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 85%;
+  padding: 25px 0;
+  z-index: 1;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.header-container nav ul {
+  display: flex;
+  gap: 40px;
+}
+.header-container nav ul a {
+  color: black;
+  text-decoration: none;
+  font-size: 15px;
+}
+.header-container ul {
+  display: flex;
+  gap: 20px;
+}
+.header-container ul div {
+  position: relative;
+}
+.header-container ul div p {
+  position: absolute;
+  bottom: 60%;
+  left: 80%;
+  background-color: #f13d80;
+  color: white;
+  border-radius: 50%;
+  font-size: 9px;
+  padding: 1px 5px;
+}
+.header-container ul svg {
+  color: black;
+  height: 17px;
+  width: 17px;
+}
+
+.banner-container {
+  background-color: #ecfdff;
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  padding-top: 80px;
+  user-select: none;
+}
+.banner-container .content-row {
+  display: flex;
+  justify-content: space-between;
+  width: 85%;
+  align-items: center;
+  margin: 0 auto;
+}
+.banner-container .content-row img {
+  width: 60%;
+  object-fit: cover;
+}
+.banner-container .content-row .content {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 25px;
+  width: 30%;
+}
+.banner-container .content-row .content h1 {
+  font-size: 60px;
+}
+.banner-container .content-row .content p {
+  font-size: 14px;
+  font-weight: 400;
+}
+.banner-container .content-row .content button {
+  padding: 15px 40px;
+  border: none;
+  background: linear-gradient(16deg, #ff005a, #ff5d2d, #ffba00);
+  background-size: 200%;
+  background-position: left;
+  cursor: pointer;
+  font-size: 15px;
+  color: white;
+  border-radius: 5px;
+  font-weight: 500;
+  transition: background-position 0.6s ease;
+}
+.banner-container .content-row .content button:hover {
+  background-position: right;
+}/*# sourceMappingURL=main.css.map */
